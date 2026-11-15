@@ -12164,7 +12164,7 @@
           "ownership": "managed"
         }
       },
-      "manifest": "/Users/averrik/Cloud/github/libraries/reports/sha/manifest.json",
+      "manifest": "/Users/averrik/Cloud/github/reports/sha/manifest.json",
       "checks": [
         [
           "Rscript",
