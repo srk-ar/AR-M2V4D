@@ -1,17 +1,17 @@
 # nolint start
-if (!exists("UHSTable"))   UHSTable   <- .loadTable("UHSTable", "hazard")
-if (!exists("GMPETable"))  GMPETable  <- .loadTable("GMPETable", "hazard")
-if (!exists("ScenarioGMPETable")) ScenarioGMPETable <- .loadTable("ScenarioGMPETable", "hazard")
-if (!exists("ScenarioTable")) ScenarioTable <- .loadTable("ScenarioTable", "hazard")
-if (!exists("MCETable"))   MCETable   <- .loadTable("MCETable", "hazard")
-if (!exists("AEPTable"))   AEPTable   <- .loadTable("AEPTable", "hazard")
-if (!exists("AEPSTable"))  AEPSTable  <- .loadTable("AEPSTable", "hazard")
+if (!exists("UHSTable"))   UHSTable   <- .loadTable("UHSTable", "esteva")
+if (!exists("GMPETable"))  GMPETable  <- .loadTable("GMPETable", "esteva")
+if (!exists("ScenarioGMPETable")) ScenarioGMPETable <- .loadTable("ScenarioGMPETable", "esteva")
+if (!exists("ScenarioTable")) ScenarioTable <- .loadTable("ScenarioTable", "esteva")
+if (!exists("MCETable"))   MCETable   <- .loadTable("MCETable", "esteva")
+if (!exists("AEPTable"))   AEPTable   <- .loadTable("AEPTable", "esteva")
+if (!exists("AEPSTable"))  AEPSTable  <- .loadTable("AEPSTable", "esteva")
 if (!exists("DnTable"))    DnTable    <- .loadTable("DnTable", "newmark")
 if (!exists("kmaxTable"))  kmaxTable  <- .loadTable("kmaxTable", "newmark")
 if (!exists("ShearTable")) ShearTable <- .loadTable("ShearTable", "newmark")
-if (!exists("RMwTable"))   RMwTable   <- .loadTable("RMwTable", "hazard")
-if (!exists("DEQTable"))   DEQTable   <- .loadTable("DEQTable", "hazard")
-if (!exists("ASCETable"))  ASCETable  <- .loadTable("ASCETable", "hazard")
+if (!exists("RMwTable"))   RMwTable   <- .loadTable("RMwTable", "esteva")
+if (!exists("DEQTable"))   DEQTable   <- .loadTable("DEQTable", "esteva")
+if (!exists("ASCETable"))  ASCETable  <- .loadTable("ASCETable", "esteva")
 
 # ── UHSTable ──────────────────────────────────────────────────────────────────
 if (!is.null(UHSTable) && !exists("Tn.PGA")) {

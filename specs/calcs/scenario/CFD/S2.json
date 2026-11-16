@@ -1,7 +1,7 @@
 {
   "modelID": "S2",
   "mode": "scenario",
-  "description": "Crawford official S2, approved 2026-09-22: SCC Mw4.5, Repi5km, depth2.5km; synthetic near-site design scenario, idealized North G plane112.5/80/90. See data/hazard/dsha/RATIONALE.md.",
+  "description": "Crawford official S2, approved 2026-09-22: SCC Mw4.5, Repi5km, depth2.5km; synthetic near-site design scenario, idealized North G plane112.5/80/90. See data/esteva/dsha/RATIONALE.md.",
   "gmmDir": "~/kashimaDB/openquake/gmm/TRT",
   "TRT": {
     "SCC": "NBCC"

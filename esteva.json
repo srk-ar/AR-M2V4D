@@ -1,0 +1,14 @@
+{
+  "path": {
+    "output": "data/esteva/output",
+    "run": "data/esteva/run",
+    "uhs": "data/esteva/uhs",
+    "mce": "data/esteva/mce",
+    "disagg": "data/esteva/disagg",
+    "data": "data/esteva/tables",
+    "calcs": "specs/calcs",
+    "sites": "specs/sites"
+  },
+  "uhsOQWeight": 0.5,
+  "TR.gmdp": [100, 200, 500, 1000, 2000, 2500, 5000, 10000]
+}

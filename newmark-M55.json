@@ -1,8 +1,8 @@
 {
   "path": {
     "tables": "data/newmark-M55",
-    "data": "data/hazard/tables",
-    "uhs": "data/hazard/uhs",
+    "data": "data/esteva/tables",
+    "uhs": "data/esteva/uhs",
     "calc": "specs/calcs/classical/M2V4D.json"
   },
   "Vref.gmdp": 760,

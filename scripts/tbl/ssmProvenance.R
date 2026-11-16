@@ -1,15 +1,15 @@
-# The outer oqt attribute is shared by historical OQT and current Hazard tables.
+# The outer oqt attribute is shared by historical OQT/Hazard and current Esteva tables.
 .validateSSMProvenance <- function(data, file, model) {
   Meta <- attr(data, "oqt", exact = TRUE)
   Required <- c("producer", "written", "units", "keyRule", "selection", "engine", "inputs")
   if (!is.list(Meta) || !all(Required %in% names(Meta))) {
     stop(file, ": SSM inventory lacks required provenance.", call. = FALSE)
   }
-  Version <- intersect(c("hazard", "oqt"), names(Meta))
+  Version <- intersect(c("esteva", "hazard", "oqt"), names(Meta))
   if (!length(Version)) {
-    stop(file, ": SSM provenance identifies neither Hazard nor OQT.", call. = FALSE)
+    stop(file, ": SSM provenance does not identify Esteva, Hazard or OQT.", call. = FALSE)
   }
-  Patterns <- c(hazard = "^[0-9]+([.-][0-9]+)+$", oqt = "^[0-9a-f]{7,40}$")
+  Patterns <- c(esteva = "^[0-9]+([.-][0-9]+)+$", hazard = "^[0-9]+([.-][0-9]+)+$", oqt = "^[0-9a-f]{7,40}$")
   for (x in Version) {
     if (!is.character(Meta[[x]]) || length(Meta[[x]]) != 1L ||
         is.na(Meta[[x]]) || !grepl(Patterns[[x]], Meta[[x]])) {

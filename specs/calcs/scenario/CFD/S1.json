@@ -1,7 +1,7 @@
 {
   "modelID": "S1",
   "mode": "scenario",
-  "description": "Crawford official S1, approved 2026-09-22: SCC Mw6.5, Repi100km, depth15km; synthetic regional design scenario, Timiskaming plane analogue324/46/100. See data/hazard/dsha/RATIONALE.md.",
+  "description": "Crawford official S1, approved 2026-09-22: SCC Mw6.5, Repi100km, depth15km; synthetic regional design scenario, Timiskaming plane analogue324/46/100. See data/esteva/dsha/RATIONALE.md.",
   "gmmDir": "~/kashimaDB/openquake/gmm/TRT",
   "TRT": {
     "SCC": "NBCC"

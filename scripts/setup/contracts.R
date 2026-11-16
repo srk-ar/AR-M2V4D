@@ -1,7 +1,7 @@
 # nolint start
 # contracts.R — the project's producer contracts, read as data.
 #
-# hazard.json and newmark.json declare where each producer writes its tables and
+# esteva.json and newmark.json declare where each producer writes its tables and
 # the scientific selection this report publishes. They are the only declaration:
 # there is no default location and no fallback to a previous layout. A missing
 # contract, a missing key or a declared path without its table is an error that
@@ -60,18 +60,18 @@
   Value
 }
 
-Contracts <- list(hazard = .readContract(root, "hazard"),
+Contracts <- list(esteva = .readContract(root, "esteva"),
                   newmark = .readContract(root, "newmark"))
-# Each producer declares the directory it writes under its own key: hazard
+# Each producer declares the directory it writes under its own key: esteva
 # names the directory of its tables, newmark the directory it owns. Reading
-# newmark from path.data would resolve to the hazard tables it only reads.
-DataKey <- list(hazard = "data", newmark = "tables")
-DataRoot <- list(hazard = .contractRoot(Contracts$hazard, DataKey$hazard, root),
+# newmark from path.data would resolve to the esteva tables it only reads.
+DataKey <- list(esteva = "data", newmark = "tables")
+DataRoot <- list(esteva = .contractRoot(Contracts$esteva, DataKey$esteva, root),
                  newmark = .contractRoot(Contracts$newmark, DataKey$newmark, root))
 
-# The calculation specifications the report describes. The hazard contract
+# The calculation specifications the report describes. The esteva contract
 # declares where they live, so the report never spells that directory.
-CalcRoot <- .contractRoot(Contracts$hazard, "calcs", root)
+CalcRoot <- .contractRoot(Contracts$esteva, "calcs", root)
 
 # A declared root that holds no product of its producer is a misconfigured
 # project, not a project without results: it is the case that used to publish

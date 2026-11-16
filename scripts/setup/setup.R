@@ -4,7 +4,7 @@
 # Responsibilities:
 #   1) packages / libraries
 #   2) helpers (utils.R)
-#   3) project contracts (hazard.json, newmark.json)
+#   3) project contracts (esteva.json, newmark.json)
 #   4) params.yml
 #   5) plotting / formatting defaults
 #   6) OQ table loading (global.R)
@@ -41,7 +41,7 @@ source(file.path(root, "scripts", "setup", "utils.R"))
 .installSiteChunkLabelHook()
 ID_max <- "max"
 
-# ── 3) Project contracts (hazard.json, newmark.json) ───────────────────
+# ── 3) Project contracts (esteva.json, newmark.json) ───────────────────
 source(file.path(root, "scripts", "setup", "contracts.R"))
 ID.gmdp    <- .contractValue(Contracts$newmark, "ID.gmdp")
 IDm        <- .contractValue(Contracts$newmark, "IDm")

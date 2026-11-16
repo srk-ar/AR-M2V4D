@@ -61,11 +61,11 @@ rsconnect/
 # ignored.
 
 # OpenQuake execution scratch and packed runs are reproducible runtime state.
-/data/hazard/.tmp*/
-/data/hazard/run/
-/data/hazard/logs/
+/data/esteva/.tmp*/
+/data/esteva/run/
+/data/esteva/logs/
 
-data/hazard/!archive/
+data/esteva/!archive/
 
 report/!archive/
 report/.quarto/

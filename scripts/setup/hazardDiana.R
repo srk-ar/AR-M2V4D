@@ -4,7 +4,7 @@ readDianaCurves <- function(root, vs30) {
   Spec <- jsonlite::fromJSON(file.path(root, "specs/calcs/classical/M2V4D.json"))
   Site <- jsonlite::fromJSON(file.path(root, "specs/sites/CFD.json"))
   rbindlist(lapply(vs30, function(v) {
-    Archive <- file.path(root, "data/hazard/output/classical/M2V4D/CFD", v,
+    Archive <- file.path(root, "data/esteva/output/classical/M2V4D/CFD", v,
                          paste0("hazard_curves.M2V4D.CFD.", v, ".zip"))
     Members <- utils::unzip(Archive, list = TRUE)
     stopifnot(all(grepl("^(hazard|quantile)_curve-", Members$Name)), all(Members$Length < 10000))
@@ -34,7 +34,7 @@ readDianaCurves <- function(root, vs30) {
 
 readDiana <- function(root) {
   Layout <- jsonlite::fromJSON(file.path(root, "_local/hazard.diana.json"), simplifyVector = FALSE)
-  UHS <- readRDS(file.path(root, "data/hazard/tables/UHSTable.Rds"))[
+  UHS <- readRDS(file.path(root, "data/esteva/tables/UHSTable.Rds"))[
     ID == "M2V4D" & siteID == "CFD" & Vs30 %in% unlist(Layout$vs30)]
   UHS[p != "mean", p := as.character(as.numeric(p))]
   Keys <- c("Vs30", "TR", "Tn", "p")
@@ -52,7 +52,7 @@ readDiana <- function(root) {
               variable.name = "imt", value.name = "SaF")
   NRC[, Tn := c(0, 0.05, 0.1, 0.2, 0.3, 0.5, 1, 2, 5, 10)[match(imt, c("pga", "sa0p05", "sa0p1", "sa0p2", "sa0p3", "sa0p5", "sa1p0", "sa2p0", "sa5p0", "sa10p0"))]]
   stopifnot(!anyNA(NRC[, .(Vs30, TR, Tn, SaF)]), !anyDuplicated(NRC, by = c("Vs30", "TR", "Tn")))
-  RMw <- readRDS(file.path(root, "data/hazard/tables/RMwTable.Rds"))[
+  RMw <- readRDS(file.path(root, "data/esteva/tables/RMwTable.Rds"))[
     ID == "M2V4D" & siteID == "CFD" & Tn == 0 & TR %in% unlist(Layout$tr)]
   AEP <- readDianaCurves(root, unlist(Layout$vs30))
   stopifnot(!anyDuplicated(AEP, by = c("Vs30", "Tn", "p", "Sa")))
