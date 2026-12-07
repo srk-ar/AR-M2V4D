@@ -80,3 +80,25 @@ Read from remote host tms9900.local: No route to host
 client_loop: send disconnect: Broken pipe
 2026-10-24 18:24:47 tunnel exited, retrying
 2026-10-24 18:25:02 tunnel up
+Connection to tms9900.local closed by remote host.
+2026-10-26 07:49:57 tunnel exited, retrying
+2026-10-26 07:50:45 tunnel up
+Timeout, server tms9900.local not responding.
+2026-10-26 11:29:54 tunnel exited, retrying
+2026-10-26 16:43:37 tunnel up
+Read from remote host tms9900.local: No route to host
+client_loop: send disconnect: Broken pipe
+2026-10-26 17:58:30 tunnel exited, retrying
+2026-10-30 20:11:23 tunnel up
+Connection to tms9900.local closed by remote host.
+2026-10-31 23:52:48 tunnel exited, retrying
+2026-10-31 23:53:37 tunnel up
+channel 2: open failed: connect failed: Connection refused
+channel 2: open failed: connect failed: Connection refused
+Read from remote host tms9900.local: No route to host
+client_loop: send disconnect: Broken pipe
+2026-11-02 10:04:59 tunnel exited, retrying
+2026-11-02 16:42:35 tunnel up
+Read from remote host tms9900.local: Operation timed out
+client_loop: send disconnect: Broken pipe
+2026-11-05 09:42:23 tunnel exited, retrying

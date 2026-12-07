@@ -78,6 +78,10 @@ report/data/
 # Local Netlify folder
 .netlify
 
+# Generated report sites and local IDE settings
+/html/
+/.idea/
+
 # Generated Word reports and client deliveries remain local.
 /docx/
 *.docx
